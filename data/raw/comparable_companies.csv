@@ -1,0 +1,7 @@
+ticker,company,category,market_cap_m,enterprise_value_m,revenue_m,ebitda_m,ev_revenue,ev_ebitda,source
+PLUG,Plug Power,Hydrogen systems / electrolyzers,1320,2900,1300,,2.2,,Yahoo Finance / filings snapshot
+BE,Bloom Energy,Solid oxide fuel cells,5050,4200,1500,-30,2.8,,Yahoo Finance / filings snapshot
+FCEL,FuelCell Energy,Fuel-cell platforms,95,210,90,,2.3,,Yahoo Finance / filings snapshot
+NLLSF,Nel ASA,Hydrogen equipment,560,440,160,,2.8,,Public market snapshot
+ITMPF,ITM Power,Electrolyzer systems,360,240,35,,6.9,,Public market snapshot
+CMI,Cummins / Accelera reference,Diversified industrial / clean power,45500,50500,34300,5300,1.5,9.5,Yahoo Finance / filings snapshot

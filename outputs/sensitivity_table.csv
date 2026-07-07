@@ -1,0 +1,111 @@
+sensitivity,growth,gross_margin,equity_value_m,discount_rate,terminal_multiple,scenario,pv_fcf_m,terminal_value_m,pv_terminal_value_m,enterprise_value_m,cash_m,debt_m,implied_share_price,terminal_revenue_multiple,annual_burn_m,runway_years,multiple,revenue_m
+Revenue growth vs gross margin,0.1,0.15,875.3782142050001,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.1,0.2,883.38003314,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.1,0.25,891.3818520750001,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.1,0.30000000000000004,899.3836710100001,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.1,0.3500000000000001,907.3854899450001,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.15000000000000002,0.15,961.017412002031,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.15000000000000002,0.2,971.0108401881248,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.15000000000000002,0.25,981.0042683742186,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.15000000000000002,0.30000000000000004,990.9976965603123,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.15000000000000002,0.3500000000000001,1000.9911247464061,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.20000000000000004,0.15,1062.9183705599999,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.20000000000000004,0.2,1075.28158848,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.20000000000000004,0.25,1087.6448063999999,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.20000000000000004,0.30000000000000004,1100.00802432,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.20000000000000004,0.3500000000000001,1112.37124224,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.25000000000000006,0.15,1183.2943237304687,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.25000000000000006,0.2,1198.456982421875,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.25000000000000006,0.25,1213.6196411132812,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.25000000000000006,0.30000000000000004,1228.7822998046875,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.25000000000000006,0.3500000000000001,1243.9449584960937,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.30000000000000004,0.15,1324.550786315,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.30000000000000004,0.2,1342.99847902,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.30000000000000004,0.25,1361.446171725,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.30000000000000004,0.30000000000000004,1379.8938644300001,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.30000000000000004,0.3500000000000001,1398.3415571350001,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.3500000000000001,0.15,1489.2935657714065,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.3500000000000001,0.2,1511.5724859056254,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.3500000000000001,0.25,1533.851406039844,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.3500000000000001,0.30000000000000004,1556.130326174063,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.3500000000000001,0.3500000000000001,1578.4092463082816,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.40000000000000013,0.15,1680.3367739200005,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.40000000000000013,0.2,1707.0585593600006,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.40000000000000013,0.25,1733.7803448000006,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.40000000000000013,0.30000000000000004,1760.5021302400005,,,,,,,,,,,,,,,
+Revenue growth vs gross margin,0.40000000000000013,0.3500000000000001,1787.2239156800006,,,,,,,,,,,,,,,
+Discount rate vs terminal revenue multiple,,,316.70849673903297,0.1,1.0,Base case,-410.1063945065972,314.8786875,195.5148912456302,-214.59150326096702,531.3,0.0,1.052887289690934,1.0,,,,
+Discount rate vs terminal revenue multiple,,,414.465942361848,0.1,1.5,Base case,-410.1063945065972,472.31803125,293.2723368684453,-116.83405763815193,531.3,0.0,1.3778787977455054,1.5,,,,
+Discount rate vs terminal revenue multiple,,,512.2233879846631,0.1,2.0,Base case,-410.1063945065972,629.757375,391.0297824912604,-19.07661201533682,531.3,0.0,1.7028703058000767,2.0,,,,
+Discount rate vs terminal revenue multiple,,,609.9808336074783,0.1,2.5,Base case,-410.1063945065972,787.1967187500001,488.78722811407556,78.68083360747835,531.3,0.0,2.0278618138546487,2.5,,,,
+Discount rate vs terminal revenue multiple,,,707.7382792302933,0.1,3.0,Base case,-410.1063945065972,944.6360625,586.5446737368906,176.43827923029335,531.3,0.0,2.35285332190922,3.0,,,,
+Discount rate vs terminal revenue multiple,,,805.4957248531084,0.1,3.5,Base case,-410.1063945065972,1102.07540625,684.3021193597057,274.19572485310846,531.3,0.0,2.6778448299637914,3.5,,,,
+Discount rate vs terminal revenue multiple,,,319.3645344011256,0.12000000000000001,1.0,Base case,-390.60608917979874,314.8786875,178.67062358092437,-211.93546559887437,531.3,0.0,1.0617172021314014,1.0,,,,
+Discount rate vs terminal revenue multiple,,,408.69984619158777,0.12000000000000001,1.5,Base case,-390.60608917979874,472.31803125,268.00593537138656,-122.60015380841219,531.3,0.0,1.3587095950518209,1.5,,,,
+Discount rate vs terminal revenue multiple,,,498.03515798204995,0.12000000000000001,2.0,Base case,-390.60608917979874,629.757375,357.34124716184874,-33.26484201795,531.3,0.0,1.6557019879722406,2.0,,,,
+Discount rate vs terminal revenue multiple,,,587.3704697725123,0.12000000000000001,2.5,Base case,-390.60608917979874,787.1967187500001,446.676558952311,56.07046977251224,531.3,0.0,1.9526943808926602,2.5,,,,
+Discount rate vs terminal revenue multiple,,,676.7057815629744,0.12000000000000001,3.0,Base case,-390.60608917979874,944.6360625,536.0118707427731,145.40578156297437,531.3,0.0,2.2496867738130795,3.0,,,,
+Discount rate vs terminal revenue multiple,,,766.0410933534365,0.12000000000000001,3.5,Base case,-390.60608917979874,1102.07540625,625.3471825332354,234.7410933534366,531.3,0.0,2.546679166733499,3.5,,,,
+Discount rate vs terminal revenue multiple,,,322.26057236945746,0.14,1.0,Base case,-372.57755099278916,314.8786875,163.53812336224667,-209.0394276305425,531.3,0.0,1.0713449879303771,1.0,,,,
+Discount rate vs terminal revenue multiple,,,404.02963405058074,0.14,1.5,Base case,-372.57755099278916,472.31803125,245.30718504336997,-127.27036594941919,531.3,0.0,1.3431836238383668,1.5,,,,
+Discount rate vs terminal revenue multiple,,,485.79869573170413,0.14,2.0,Base case,-372.57755099278916,629.757375,327.07624672449333,-45.501304268295826,531.3,0.0,1.6150222597463568,2.0,,,,
+Discount rate vs terminal revenue multiple,,,567.5677574128274,0.14,2.5,Base case,-372.57755099278916,787.1967187500001,408.84530840561666,36.26775741282751,531.3,0.0,1.8868608956543464,2.5,,,,
+Discount rate vs terminal revenue multiple,,,649.3368190939507,0.14,3.0,Base case,-372.57755099278916,944.6360625,490.61437008673994,118.03681909395078,531.3,0.0,2.158699531562336,3.0,,,,
+Discount rate vs terminal revenue multiple,,,731.1058807750741,0.14,3.5,Base case,-372.57755099278916,1102.07540625,572.3834317678633,199.80588077507412,531.3,0.0,2.430538167470326,3.5,,,,
+Discount rate vs terminal revenue multiple,,,325.3398584496579,0.16000000000000003,1.0,Base case,-355.8779829456332,314.8786875,149.9178413952912,-205.96014155034203,531.3,0.0,1.0815819762289158,1.0,,,,
+Discount rate vs terminal revenue multiple,,,400.29877914730355,0.16000000000000003,1.5,Base case,-355.8779829456332,472.31803125,224.8767620929368,-131.00122085269643,531.3,0.0,1.330780515782259,1.5,,,,
+Discount rate vs terminal revenue multiple,,,475.2576998449491,0.16000000000000003,2.0,Base case,-355.8779829456332,629.757375,299.8356827905824,-56.04230015505084,531.3,0.0,1.5799790553356021,2.0,,,,
+Discount rate vs terminal revenue multiple,,,550.2166205425947,0.16000000000000003,2.5,Base case,-355.8779829456332,787.1967187500001,374.794603488228,18.916620542594785,531.3,0.0,1.829177594888945,2.5,,,,
+Discount rate vs terminal revenue multiple,,,625.1755412402404,0.16000000000000003,3.0,Base case,-355.8779829456332,944.6360625,449.7535241858736,93.87554124024035,531.3,0.0,2.0783761344422884,3.0,,,,
+Discount rate vs terminal revenue multiple,,,700.1344619378859,0.16000000000000003,3.5,Base case,-355.8779829456332,1102.07540625,524.7124448835192,168.83446193788598,531.3,0.0,2.327574673995631,3.5,,,,
+Discount rate vs terminal revenue multiple,,,328.5552886717433,0.18000000000000002,1.0,Base case,-340.38108762905716,314.8786875,137.63637630080052,-202.74471132825664,531.3,0.0,1.0922715713821254,1.0,,,,
+Discount rate vs terminal revenue multiple,,,397.3734768221435,0.18000000000000002,1.5,Base case,-340.38108762905716,472.31803125,206.45456445120075,-133.9265231778564,531.3,0.0,1.3210554415629772,1.5,,,,
+Discount rate vs terminal revenue multiple,,,466.19166497254383,0.18000000000000002,2.0,Base case,-340.38108762905716,629.757375,275.27275260160104,-65.10833502745612,531.3,0.0,1.5498393117438292,2.0,,,,
+Discount rate vs terminal revenue multiple,,,535.0098531229442,0.18000000000000002,2.5,Base case,-340.38108762905716,787.1967187500001,344.0909407520013,3.709853122944139,531.3,0.0,1.7786231819246814,2.5,,,,
+Discount rate vs terminal revenue multiple,,,603.8280412733443,0.18000000000000002,3.0,Base case,-340.38108762905716,944.6360625,412.9091289024015,72.52804127334434,531.3,0.0,2.007407052105533,3.0,,,,
+Discount rate vs terminal revenue multiple,,,672.6462294237446,0.18000000000000002,3.5,Base case,-340.38108762905716,1102.07540625,481.72731705280177,141.3462294237446,531.3,0.0,2.2361909222863847,3.5,,,,
+Cash burn vs liquidity runway,,,,,,,,,,,300.0,,,,50.0,6.0,,
+Cash burn vs liquidity runway,,,,,,,,,,,400.0,,,,50.0,8.0,,
+Cash burn vs liquidity runway,,,,,,,,,,,500.0,,,,50.0,10.0,,
+Cash burn vs liquidity runway,,,,,,,,,,,600.0,,,,50.0,12.0,,
+Cash burn vs liquidity runway,,,,,,,,,,,300.0,,,,75.0,4.0,,
+Cash burn vs liquidity runway,,,,,,,,,,,400.0,,,,75.0,5.333333333333333,,
+Cash burn vs liquidity runway,,,,,,,,,,,500.0,,,,75.0,6.666666666666667,,
+Cash burn vs liquidity runway,,,,,,,,,,,600.0,,,,75.0,8.0,,
+Cash burn vs liquidity runway,,,,,,,,,,,300.0,,,,100.0,3.0,,
+Cash burn vs liquidity runway,,,,,,,,,,,400.0,,,,100.0,4.0,,
+Cash burn vs liquidity runway,,,,,,,,,,,500.0,,,,100.0,5.0,,
+Cash burn vs liquidity runway,,,,,,,,,,,600.0,,,,100.0,6.0,,
+Cash burn vs liquidity runway,,,,,,,,,,,300.0,,,,125.0,2.4,,
+Cash burn vs liquidity runway,,,,,,,,,,,400.0,,,,125.0,3.2,,
+Cash burn vs liquidity runway,,,,,,,,,,,500.0,,,,125.0,4.0,,
+Cash burn vs liquidity runway,,,,,,,,,,,600.0,,,,125.0,4.8,,
+Cash burn vs liquidity runway,,,,,,,,,,,300.0,,,,150.0,2.0,,
+Cash burn vs liquidity runway,,,,,,,,,,,400.0,,,,150.0,2.6666666666666665,,
+Cash burn vs liquidity runway,,,,,,,,,,,500.0,,,,150.0,3.3333333333333335,,
+Cash burn vs liquidity runway,,,,,,,,,,,600.0,,,,150.0,4.0,,
+EV/Revenue multiple vs forecast revenue,,,,,,,,,,150.0,,,,,,,1.0,150.0
+EV/Revenue multiple vs forecast revenue,,,,,,,,,,200.0,,,,,,,1.0,200.0
+EV/Revenue multiple vs forecast revenue,,,,,,,,,,300.0,,,,,,,1.0,300.0
+EV/Revenue multiple vs forecast revenue,,,,,,,,,,400.0,,,,,,,1.0,400.0
+EV/Revenue multiple vs forecast revenue,,,,,,,,,,500.0,,,,,,,1.0,500.0
+EV/Revenue multiple vs forecast revenue,,,,,,,,,,225.0,,,,,,,1.5,150.0
+EV/Revenue multiple vs forecast revenue,,,,,,,,,,300.0,,,,,,,1.5,200.0
+EV/Revenue multiple vs forecast revenue,,,,,,,,,,450.0,,,,,,,1.5,300.0
+EV/Revenue multiple vs forecast revenue,,,,,,,,,,600.0,,,,,,,1.5,400.0
+EV/Revenue multiple vs forecast revenue,,,,,,,,,,750.0,,,,,,,1.5,500.0
+EV/Revenue multiple vs forecast revenue,,,,,,,,,,300.0,,,,,,,2.0,150.0
+EV/Revenue multiple vs forecast revenue,,,,,,,,,,400.0,,,,,,,2.0,200.0
+EV/Revenue multiple vs forecast revenue,,,,,,,,,,600.0,,,,,,,2.0,300.0
+EV/Revenue multiple vs forecast revenue,,,,,,,,,,800.0,,,,,,,2.0,400.0
+EV/Revenue multiple vs forecast revenue,,,,,,,,,,1000.0,,,,,,,2.0,500.0
+EV/Revenue multiple vs forecast revenue,,,,,,,,,,375.0,,,,,,,2.5,150.0
+EV/Revenue multiple vs forecast revenue,,,,,,,,,,500.0,,,,,,,2.5,200.0
+EV/Revenue multiple vs forecast revenue,,,,,,,,,,750.0,,,,,,,2.5,300.0
+EV/Revenue multiple vs forecast revenue,,,,,,,,,,1000.0,,,,,,,2.5,400.0
+EV/Revenue multiple vs forecast revenue,,,,,,,,,,1250.0,,,,,,,2.5,500.0
+EV/Revenue multiple vs forecast revenue,,,,,,,,,,450.0,,,,,,,3.0,150.0
+EV/Revenue multiple vs forecast revenue,,,,,,,,,,600.0,,,,,,,3.0,200.0
+EV/Revenue multiple vs forecast revenue,,,,,,,,,,900.0,,,,,,,3.0,300.0
+EV/Revenue multiple vs forecast revenue,,,,,,,,,,1200.0,,,,,,,3.0,400.0
+EV/Revenue multiple vs forecast revenue,,,,,,,,,,1500.0,,,,,,,3.0,500.0

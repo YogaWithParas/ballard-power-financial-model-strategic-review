@@ -1,0 +1,2 @@
+ticker,company,share_price,shares_outstanding_m,cash_and_st_investments_m,debt_m,market_cap_m,enterprise_value_m,as_of,source
+BLDP,Ballard Power Systems,2.1,300.8,531.3,0.0,631.7,100.4,2026-07-06,Yahoo Finance / Nasdaq public quote pages; shares from FY2025 40-F
